@@ -117,4 +117,4 @@ class Registry:
         self.records[shipment_id] = new
         self._index_add(new)
         self.save()
-        return Trueы
+        return True
